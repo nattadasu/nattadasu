@@ -28,9 +28,9 @@ Try to sign on my guestbook at [nattadasu/nattadasu#1](https://github.com/nattad
 
 ## GitHub Activity
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#1](https://github.com/nattadasu/kodi-rpc/pull/1) in [nattadasu/kodi-rpc](https://github.com/nattadasu/kodi-rpc)
-2. 🗣 Commented on [#11](https://github.com/nattadasu/animeApi/issues/11#issuecomment-5289473691) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
-3. 🗣 Commented on [#2](https://github.com/wetrakr/wetrakr-jf/pull/2#issuecomment-5194556739) in [wetrakr/wetrakr-jf](https://github.com/wetrakr/wetrakr-jf)
+1. ℹ️ Labeled issue [#1334](https://github.com/sonorahq/sonora/issues/1334) in [sonorahq/sonora](https://github.com/sonorahq/sonora)
+2. ℹ️ Labeled issue [#1334](https://github.com/sonorahq/sonora/issues/1334) in [sonorahq/sonora](https://github.com/sonorahq/sonora)
+3. ❗ Opened issue [#1334](https://github.com/sonorahq/sonora/issues/1334) in [sonorahq/sonora](https://github.com/sonorahq/sonora)
 4. ❗ Opened issue [#655](https://github.com/screwys/Rufin/issues/655) in [screwys/Rufin](https://github.com/screwys/Rufin)
 5. 🎉 Merged PR [#276](https://github.com/nattadasu/ryuuRyuusei/pull/276) in [nattadasu/ryuuRyuusei](https://github.com/nattadasu/ryuuRyuusei)
 <!--END_SECTION:activity-->
