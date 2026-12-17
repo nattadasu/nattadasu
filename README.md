@@ -28,8 +28,8 @@ Try to sign on my guestbook at [nattadasu/nattadasu#1](https://github.com/nattad
 
 ## GitHub Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#1340](https://github.com/sonorahq/sonora/issues/1340) in [sonorahq/sonora](https://github.com/sonorahq/sonora)
-2. ℹ️ Labeled issue [#1340](https://github.com/sonorahq/sonora/issues/1340) in [sonorahq/sonora](https://github.com/sonorahq/sonora)
+1. 🗣 Commented on [#12](https://github.com/nattadasu/animeApi/issues/12#issuecomment-7799902336) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
+2. 🗣 Commented on [#12](https://github.com/nattadasu/animeApi/issues/12#issuecomment-7798707124) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
 3. ❗ Opened issue [#1340](https://github.com/sonorahq/sonora/issues/1340) in [sonorahq/sonora](https://github.com/sonorahq/sonora)
 4. ℹ️ Labeled issue [#1334](https://github.com/sonorahq/sonora/issues/1334) in [sonorahq/sonora](https://github.com/sonorahq/sonora)
 5. ℹ️ Labeled issue [#1334](https://github.com/sonorahq/sonora/issues/1334) in [sonorahq/sonora](https://github.com/sonorahq/sonora)
