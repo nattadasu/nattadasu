@@ -28,9 +28,9 @@ Try to sign on my guestbook at [nattadasu/nattadasu#1](https://github.com/nattad
 
 ## GitHub Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#12](https://github.com/nattadasu/animeApi/issues/12#issuecomment-8055532753) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
-2. 🔒 Closed issue [#12](https://github.com/nattadasu/animeApi/issues/12) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
-3. ❗ Opened issue [#419](https://github.com/mateusseiboth/android_device_pc_x86_64/issues/419) in [mateusseiboth/android_device_pc_x86_64](https://github.com/mateusseiboth/android_device_pc_x86_64)
-4. 🗣 Commented on [#12](https://github.com/nattadasu/animeApi/issues/12#issuecomment-7799902336) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
-5. 🗣 Commented on [#12](https://github.com/nattadasu/animeApi/issues/12#issuecomment-7798707124) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
+1. ℹ️ Labeled issue [#2940](https://github.com/autobrr/autobrr/issues/2940) in [autobrr/autobrr](https://github.com/autobrr/autobrr)
+2. ❗ Opened issue [#2940](https://github.com/autobrr/autobrr/issues/2940) in [autobrr/autobrr](https://github.com/autobrr/autobrr)
+3. 🗣 Commented on [#12](https://github.com/nattadasu/animeApi/issues/12#issuecomment-8055532753) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
+4. 🔒 Closed issue [#12](https://github.com/nattadasu/animeApi/issues/12) in [nattadasu/animeApi](https://github.com/nattadasu/animeApi)
+5. ❗ Opened issue [#419](https://github.com/mateusseiboth/android_device_pc_x86_64/issues/419) in [mateusseiboth/android_device_pc_x86_64](https://github.com/mateusseiboth/android_device_pc_x86_64)
 <!--END_SECTION:activity-->
